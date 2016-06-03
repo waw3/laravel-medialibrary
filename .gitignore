@@ -3,3 +3,5 @@ docs
 vendor
 tests/temp
 composer.lock
+config.bat
+node_modules
